@@ -17,11 +17,13 @@ If Claude says it can't install the plugin, you've probably dropped the ZIP into
 
 ## Your first run
 
-Say **sample** first. You'll see all seven steps on a fictional company, so you'll know what good output looks like before you try a real one. Then paste in a client's website.
+Paste in a client's website. Claude works out who that client should sell to, then finds companies with a reason to buy now.
 
-Plan on about 10 minutes of Claude working, plus your review. It stops twice: once for you to approve the templates, and once for the messages. Nothing gets sent.
+Plan on about 10 minutes of Claude working, plus your review. Let it run while you do something else. It stops twice: once for you to approve the templates, and once for the messages. Nothing gets sent.
 
 One thing to know up front: the Quickstart finds companies and job titles, not people. You get a finished message for each company, but the export has no names or email addresses. To send it for real, add contacts from your own data tool (Apollo, Clay or similar), then import it into your sending tool.
+
+No client handy? Say **sample** to watch all seven steps on a fictional company.
 
 ## Connect your tools (optional)
 
